@@ -206,7 +206,7 @@ Potential future development areas include:
   <br />
   Digital Systems. Thoughtfully Engineered.
   <br /><br />
-  <sub>Founded and developed by Rafi.</sub>
+  <sub>Founded and developed by lofi-rafi.</sub>
   <br />
   <sub>© 2026 Nawaserafi. All rights reserved.</sub>
 </p>
