@@ -2,7 +2,6 @@
 
 ### Digital Experiences. Engineered with Purpose.
 
-```html
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Digital%20Solutions-294b37?style=for-the-badge" />
   <img src="https://img.shields.io/badge/React-19-20232a?style=for-the-badge&logo=react" />
@@ -18,7 +17,6 @@
   <a href="https://nawaserafi.vercel.app">Live Website</a> ·
   <a href="https://github.com/lofai12/nawaserafi">Source Code</a>
 </p>
-```
 
 \<p align="center">
 &#x20; \<strong>Nawaserafi\</strong> is a digital platform focused on developing modern web experiences and practical digital solutions for businesses.
