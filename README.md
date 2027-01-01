@@ -2,12 +2,23 @@
 
 ### Digital Experiences. Engineered with Purpose.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Digital%20Solutions-294b37?style=for-the-badge](https://img.shields.io/badge/Platform-Digital%20Solutions-294b37?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-19-20232a?style=for-the-badge&logo=react](https://img.shields.io/badge/React-19-20232a?style=for-the-badge\&logo=react)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vite-Build%20System-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Build%20System-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" />
-\</p>
+```html
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Digital%20Solutions-294b37?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/React-19-20232a?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-Build%20System-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+</p>
+
+<p align="center">
+  <strong>Nawaserafi</strong> is a digital platform focused on developing modern web experiences and practical digital solutions for businesses.
+</p>
+
+<p align="center">
+  <a href="https://nawaserafi.vercel.app">Live Website</a> ·
+  <a href="https://github.com/lofai12/nawaserafi">Source Code</a>
+</p>
+```
 
 \<p align="center">
 &#x20; \<strong>Nawaserafi\</strong> is a digital platform focused on developing modern web experiences and practical digital solutions for businesses.
