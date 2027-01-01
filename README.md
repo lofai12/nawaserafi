@@ -208,5 +208,5 @@ Potential future development areas include:
   <br /><br />
   <sub>Founded and developed by Rafi.</sub>
   <br />
-  <sub>© 2027 Nawaserafi. All rights reserved.</sub>
+  <sub>© 2026 Nawaserafi. All rights reserved.</sub>
 </p>
