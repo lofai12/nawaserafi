@@ -2,40 +2,26 @@
 
 ### Digital Experiences. Engineered with Purpose.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Digital%20Solutions-294b37?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/React-19-20232a?style=for-the-badge&logo=react" />
-  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-Build%20System-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-</p>
+
+<p align="center">   <img src="https://img.shields.io/badge/Platform-Digital%20Engineering-294b37?style=for-the-badge" />   <img src="https://img.shields.io/badge/React-Frontend-20232a?style=for-the-badge&logo=react" />   <img src="https://img.shields.io/badge/TypeScript-Development-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />   <img src="https://img.shields.io/badge/Vite-Build%20System-646CFF?style=for-the-badge&logo=vite&logoColor=white" />   <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> </p>
+
+<p align="center">   <strong>Nawaserafi</strong> is a digital development initiative focused on building modern web applications, scalable interfaces, and technology-driven solutions for businesses. </p>
 
 <p align="center">
-  <strong>Nawaserafi</strong> is a digital platform focused on developing modern web experiences and practical digital solutions for businesses.
-</p>
-
-<p align="center">
-  <a href="https://nawaserafi.vercel.app">Live Website</a> ·
+  <a href="https://nawaserafi.vercel.app">Live Website</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/lofai12/nawaserafi">Source Code</a>
 </p>
-
-\<p align="center">
-&#x20; \<strong>Nawaserafi\</strong> is a digital platform focused on developing modern web experiences and practical digital solutions for businesses.
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://nawaserafi.vercel.app](https://nawaserafi.vercel.app)">Live Website\</a> ·
-&#x20; \<a href="[https://github.com/lofai12/nawaserafi](https://github.com/lofai12/nawaserafi)">Source Code\</a>
-\</p>
 
 ---
 
 ## 01. Overview
 
-Nawaserafi is a web development initiative designed to help businesses establish and improve their digital presence through modern web technologies.
+Nawaserafi is a web development initiative focused on helping businesses establish and improve their digital presence through modern web technologies.
 
 The platform serves as a central presentation space for digital services, selected projects, and interactive website demonstrations.
 
-### Core Direction
+### Core Services
 
 - **Web Development** — Modern and responsive website development.
 - **Digital Solutions** — Technology-driven solutions for business needs.
@@ -46,42 +32,36 @@ The platform serves as a central presentation space for digital services, select
 
 ## 02. Technology Stack
 
-The application is built using a modern frontend development environment.
-
 | Technology   | Purpose                                 |
 | ------------ | --------------------------------------- |
 | React        | Component-based user interface          |
-| TypeScript   | Static typing and maintainable code     |
+| TypeScript   | Static typing                           |
 | Vite         | Development server and production build |
 | CSS3         | Styling and responsive layouts          |
 | Oxlint       | Code linting                            |
 | Vercel       | Deployment and hosting                  |
-| Git & GitHub | Version control and source management   |
+| Git & GitHub | Version control                         |
 
 ---
 
 ## 03. System Architecture
 
-The application follows a component-based frontend architecture.
-
 ```mermaid
 flowchart TD
     A[User] --> B[Web Browser]
-    B --> C[Vercel Deployment]
+    B --> C[Vercel Hosting]
     C --> D[React Application]
-    D --> E[App.tsx]
-    E --> F[UI Components]
-    E --> G[Website Demonstrations]
-    F --> H[CSS Styling]
-    G --> H
-    H --> I[Rendered Interface]
+    D --> E[Application Components]
+    E --> F[Website Demonstrations]
+    E --> G[Styling Layer]
+    F --> G
+    G --> H[Rendered Interface]
 ```
 
-### Application Structure
+### Project Structure
 
 ```text
 nawaserafi/
-│
 ├── public/
 │   ├── favicon.png
 │   ├── favicon.svg
@@ -89,16 +69,13 @@ nawaserafi/
 │
 ├── src/
 │   ├── assets/
-│   │
 │   ├── App.tsx
 │   ├── App.css
 │   ├── index.css
 │   ├── main.tsx
-│   │
 │   ├── CafeDemo.tsx
 │   ├── BarberDemo.tsx
 │   ├── FoodDemo.tsx
-│   │
 │   ├── cafe-demo.css
 │   ├── barber-demo.css
 │   └── food-demo.css
@@ -132,11 +109,6 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/lofai12/nawaserafi.git
-```
-
-Navigate to the project directory:
-
-```bash
 cd nawaserafi
 ```
 
@@ -154,13 +126,13 @@ npm run dev
 
 ### Production Build
 
-Compile and optimize the application:
+Build the application:
 
 ```bash
 npm run build
 ```
 
-Preview the production build locally:
+Preview the production build:
 
 ```bash
 npm run preview
@@ -170,7 +142,7 @@ npm run preview
 
 ## 05. Deployment Pipeline
 
-Nawaserafi uses GitHub for source code management and Vercel for production deployment.
+Nawaserafi uses GitHub for source code management and Vercel for production hosting.
 
 ```mermaid
 flowchart LR
@@ -182,50 +154,59 @@ flowchart LR
     F --> G[Live Website]
 ```
 
-Changes pushed to the connected production branch can trigger an automated deployment.
+Updates pushed to the connected production branch can trigger automated deployments.
 
-**Production URL:**
-[https://nawaserafi.vercel.app](https://nawaserafi.vercel.app)
+**Production:** [https://nawaserafi.vercel.app](https://nawaserafi.vercel.app)
 
 ---
 
 ## 06. Engineering Principles
 
-The development direction follows several engineering principles:
-
-| Principle       | Implementation                        |
-| --------------- | ------------------------------------- |
-| Maintainability | Organized components and source files |
-| Scalability     | Modular frontend architecture         |
-| Performance     | Vite-based production build           |
-| Consistency     | Reusable UI and styling patterns      |
-| Reliability     | Version control and production builds |
+| Principle       | Implementation                          |
+| --------------- | --------------------------------------- |
+| Maintainability | Organized source files and components   |
+| Scalability     | Modular frontend architecture           |
+| Performance     | Optimized production builds             |
+| Consistency     | Reusable interface patterns             |
+| Reliability     | Version control and deployment workflow |
 
 ---
 
-## 07. Project Status
+## 07. Development Roadmap
 
-Nawaserafi is an actively developed project.
+Nawaserafi is under active development.
 
-Current development focuses on improving the platform, refining its presentation, and expanding its digital service capabilities.
+Potential future development areas include:
 
-Future development may include additional business tools, management dashboards, and other technology-driven features.
+- Expanded website solutions for businesses.
+- Additional interactive website demonstrations.
+- Business management dashboards.
+- Improved service and maintenance workflows.
+- Additional technology-driven capabilities.
 
 ---
 
 ## 08. Repository Information
 
-| Property              | Details              |
-| --------------------- | -------------------- |
-| Project               | Nawaserafi           |
-| Repository            | `lofai12/nawaserafi` |
-| Repository Visibility | Public              |
-| Primary Branch        | `main`               |
-| Frontend              | React + TypeScript   |
-| Build Tool            | Vite                 |
-| Hosting               | Vercel               |
-| Status                | Active Development   |
+| Property       | Details            |
+| -------------- | ------------------ |
+| Project        | Nawaserafi         |
+| Repository     | lofai12/nawaserafi |
+| Visibility     | Public             |
+| Primary Branch | main               |
+| Frontend       | React + TypeScript |
+| Build Tool     | Vite               |
+| Hosting        | Vercel             |
+| Status         | Active Development |
 
 ---
 
-\<p align="center">   \<strong>NAWASERAFI\</strong>   \<br />   Engineering Digital Experiences.   \<br />\<br />   \<sub>Designed and developed by Rafi.\</sub> \</p>
+<p align="center">
+  <strong>NAWASERAFI</strong>
+  <br />
+  Digital Systems. Thoughtfully Engineered.
+  <br /><br />
+  <sub>Founded and developed by Rafi.</sub>
+  <br />
+  <sub>© 2027 Nawaserafi. All rights reserved.</sub>
+</p>
