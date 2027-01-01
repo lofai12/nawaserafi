@@ -210,7 +210,7 @@ Future development may include additional business tools, management dashboards,
 | --------------------- | -------------------- |
 | Project               | Nawaserafi           |
 | Repository            | `lofai12/nawaserafi` |
-| Repository Visibility | Private              |
+| Repository Visibility | Public              |
 | Primary Branch        | `main`               |
 | Frontend              | React + TypeScript   |
 | Build Tool            | Vite                 |
